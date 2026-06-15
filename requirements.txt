@@ -1,0 +1,11 @@
+torch
+torchvision
+ultralytics
+opencv-python
+pytorch-metric-learning
+scikit-learn
+matplotlib
+pandas
+numpy
+tqdm
+lapx
